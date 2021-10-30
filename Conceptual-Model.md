@@ -16,7 +16,7 @@ To describe each instance of a toolkit object, the following questions need to b
 ### 1. custom element
 * Content: can the custom element contain other elements?
   * If so, are there constraints on these elements, and if so, what are they?
-  * If there are no constraints (i.e. the custom element can contain arbitrary HTML), are the guidelines that should be followed?
+  * If there are no constraints (i.e. the custom element can contain arbitrary HTML), are there guidelines that can be provided?
   * Are there `slot names` that some of these elements need to specify using the `slot` attribute?
 * Classes: are there custom classes for this element? If so, what do they do?
 * Attributes: are there custom attributes for this element? If so, what do they do?
