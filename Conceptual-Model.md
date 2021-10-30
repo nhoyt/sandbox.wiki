@@ -68,7 +68,8 @@ Some containers in the system may allow arbitrary HTML as content, in which case
 
 What are the aspects of a content model?
 * Which child elements can the parent element contain?
-* Is there a required order for the child elements or can the order be random?
+* Are these elements optional or required?
+* Is there a particular order in which the child elements must appear, or can the order be random?
 
 Notes:
 * The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the custom element may contain one or more 'named slots').
