@@ -61,8 +61,7 @@ Each of these is described in different ways, and some only apply to certain too
 
 ## Content model
 
-When the content model for a `custom element` or a `CSS class for container element` is straightforward and rigidly 
-constrained, it should be specified precisely, either in English or using some specialized notation system, or both.
+When the content model for a `custom element` or a `CSS class for container element` is straightforward with well-defined constraints, it should be specified precisely, either in English or using some specialized notation system, or both.
 
 Some containers in the system may allow arbitrary HTML as content, in which case a content model is unnecessary. However, in such cases where the content model is wide open, it may be useful or even necessary to provide guidelines that indicate how the content will rendered.
 
