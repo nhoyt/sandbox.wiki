@@ -31,6 +31,36 @@ To describe each instance of a toolkit object, the following questions need to b
   * If so, what do they do?
 
 ## toolkit object properties
+
+As seen above, there are three main properties for toolkit objects:
+1. content
+1. classes
+1. attributes
+
+Each of these is described in different ways, and some only apply to certain toolkit objects
+
+### content
+* Applies to `custom element` and `CSS class for container element`
+* Some custom elements have `named slots`, in which case its child element may need to specify the `slot` attribute with a particular name as its value.
+* Some custom elements have very specific requirements regarding their content, while others can accommodate arbitrary HTML, so long as, in some cases at least, its follows certain constraints.
+
+### classes
+* Applies to all three types of toolkit objects
+* For a `custom element`, specifying particular CSS classes may be optional, or they may affect the visual styling of the element in various ways.
+* For `CSS class for container element` and `CSS class for standalone element`, there may be auxiliary classes that work in conjunction with the main class.
+
+### attributes
+* Applies only to 'custom element'
+* For each custom attribute that can be specified on a custom element, we need to specify:
+  * Is it required or not?
+  * If it is not required, does it have a default value?
+  * Is there a set of values to choose from, and if so, what is the effect of each one?
+  * Or can the value be any text string, e.g., some sort of label?
+  
+
+
+
+
 * `attribute`: attribute name and its possible values; is it required or is there a default value?
 * `slot`: slot name in the content model of a custom element; which elements can specify and use that slot?
 * `auxiliary class`: CSS class name; what are its effects (e.g. behavior, styling)?
