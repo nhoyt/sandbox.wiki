@@ -105,8 +105,8 @@ Add behavior to a container element (typically a 'div') such that its `details` 
 <div class="il-accordion">
   <details open>
     <summary>Choose a Program and Specialization (this starts open)</summary>
-      <p>While an applicant may apply to several programs, applying to several
-         specializations within the same program is not recommended.</p>
+    <p>While an applicant may apply to several programs, applying to several
+       specializations within the same program is not recommended.</p>
   </details>
 </div>
 ```
