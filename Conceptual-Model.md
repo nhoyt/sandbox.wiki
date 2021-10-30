@@ -17,14 +17,12 @@ There are three main toolkit objects, which fall into two categories:
 
 ### 2. `CSS class` for container element
 * Content: what elements may (or must) it contain?
-* Referring to this class as the main class:
-  * Are there other auxiliary classes associated with the main class?
-  * If so, what do they do?
+* Are there auxiliary classes associated with using this class?
+* If so, what do they do?
 
 ### 3. `CSS class` for standalone element
-* Referring to this class as the main class:
-  * Are there other auxiliary classes associated with the main class?
-  * If so, what do they do?
+* Are there auxiliary classes associated with using this class?
+* If so, what do they do?
 
 ### toolkit object properties
 * `attribute`: attribute name and its possible values; is it required or is there a default value?
