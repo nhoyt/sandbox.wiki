@@ -6,23 +6,27 @@ The main benefits of a conceptual model derive from creating meaningful labels a
 
 ## toolkit objects
 
-There are three main toolkit objects, which fall into two categories:
-* custom elements
-* CSS classes
+There are three main toolkit objects
+1. custom element
+1. CSS class for container element
+1. CSS class for standalone element
+
+To describe each instance of a toolkit object, the following questions need to be answered:
 
 ### 1. `custom element`
-* Content: what child elements may (or must) it contain?
+* Content: can the custom element contain other elements?
+  * If so, are there constraints on these elements, and if so, what are they?
 * Classes: are there custom classes for this element? If so, what do they do?
 * Attributes: are there custom attributes for this element? If so, what do they do?
 
 ### 2. `CSS class` for container element
-* Content: what elements may (or must) it contain?
-* Are there auxiliary classes associated with using this class?
-* If so, what do they do?
+* Content: are there constraints on what elements the container element can contain? If so, what are they?
+* Other classes: are there auxiliary classes associated with using this class?
+  * If so, what do they do?
 
 ### 3. `CSS class` for standalone element
-* Are there auxiliary classes associated with using this class?
-* If so, what do they do?
+* Other classes: are there auxiliary classes associated with using this class?
+  * If so, what do they do?
 
 ### toolkit object properties
 * `attribute`: attribute name and its possible values; is it required or is there a default value?
