@@ -22,7 +22,9 @@ To describe each instance of a toolkit object, the following questions need to b
 * Attributes: are there custom attributes for this element? If so, what do they do?
 
 ### CSS class for container element
-* Content: are there constraints on what elements the container element can contain, and if so, what are they?
+* Content:
+  * Are there constraints on what elements the container element can contain, and if so, what are they?
+  * If there are no constraints (i.e. the container element can contain arbitrary HTML), are there guidelines that can be provided?
 * Other classes: are there auxiliary classes associated with using this class?
   * If so, what do they do?
 
