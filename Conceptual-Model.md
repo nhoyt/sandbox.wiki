@@ -25,11 +25,11 @@ To describe each instance of a toolkit object, the following questions need to b
 * Content:
   * Are there constraints on what elements the container element can contain, and if so, what are they?
   * If there are no constraints (i.e. the container element can contain arbitrary HTML), are there guidelines that can be provided?
-* Other classes: are there auxiliary classes associated with using this class?
+* Other classes: are there auxiliary classes associated with using the main class?
   * If so, what do they do?
 
 ### CSS class for standalone element
-* Other classes: are there auxiliary classes associated with using this class?
+* Other classes: are there auxiliary classes associated with using the main class?
   * If so, what do they do?
 
 ## toolkit object properties
