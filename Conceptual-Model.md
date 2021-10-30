@@ -94,7 +94,7 @@ What are the aspects of a content model?
 
 ### `class="il-accordion"`
 
-Add behavior to a container element (typically a 'div') such that its `details` children can be toggled `open` or 'closed' in specific ways.
+Add behavior to a container element (typically a 'div') such that its `details` children can be toggled open or closed in specific ways.
 
 * Object type: `class for container element`
 * Suggested container element: `div`
@@ -112,8 +112,8 @@ Add behavior to a container element (typically a 'div') such that its `details` 
 ```
 
 Auxiliary classes that change the behavior of `il-accordion`:
-* `il‑accordion_multiple` (default): Multiple `details` elements can be opened at once
-* `il‑accordion`: Only one `details` element can be open at a time
+* `il‑accordion_multiple` (default): Multiple `details` elements can be open
+* `il‑accordion`: Only one `details` element can be open
 
 Auxiliary classes that change the styling of `il-accordion`:
 * `il-details-solid` (default): No border around the summary (and details/summary when open)
