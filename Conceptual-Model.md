@@ -13,18 +13,18 @@ There are three main toolkit objects:
 
 To describe each instance of a toolkit object, the following questions need to be answered:
 
-### 1. `custom element`
+### 1. custom element
 * Content: can the custom element contain other elements?
   * If so, are there constraints on these elements, and if so, what are they?
 * Classes: are there custom classes for this element? If so, what do they do?
 * Attributes: are there custom attributes for this element? If so, what do they do?
 
-### 2. `CSS class` for container element
+### 2. CSS class for container element
 * Content: are there constraints on what elements the container element can contain, and if so, what are they?
 * Other classes: are there auxiliary classes associated with using this class?
   * If so, what do they do?
 
-### 3. `CSS class` for standalone element
+### 3. CSS class for standalone element
 * Other classes: are there auxiliary classes associated with using this class?
   * If so, what do they do?
 
