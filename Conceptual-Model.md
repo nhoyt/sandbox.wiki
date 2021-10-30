@@ -41,7 +41,7 @@ Each of these is described in different ways, and some only apply to certain too
 
 ### content
 * Applies to `custom element` and `CSS class for container element`
-* Some custom elements have `named slots`, in which case its child element may need to specify the `slot` attribute with a particular name as its value.
+* Some custom elements have `named slots`, in which case one or more of its child elements may need to specify the `slot` attribute with a particular name as its value.
 * Some custom elements have very specific requirements regarding their content, while others can accommodate arbitrary HTML, so long as, in some cases at least, its follows certain constraints.
 
 ### classes
