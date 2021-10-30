@@ -30,14 +30,14 @@ To describe each instance of a toolkit object, the following questions need to b
 * Other classes: are there auxiliary classes associated with using this class?
   * If so, what do they do?
 
-### toolkit object properties
+## toolkit object properties
 * `attribute`: attribute name and its possible values; is it required or is there a default value?
 * `slot`: slot name in the content model of a custom element; which elements can specify and use that slot?
 * `auxiliary class`: CSS class name; what are its effects (e.g. behavior, styling)?
 
-### Notes
+## Notes
 
-#### Main questions to be answered in documentation for toolkit objects
+### Main questions to be answered in documentation for toolkit objects
 
 For custom elements and container classes, the main question that should be answered is:
 
@@ -58,7 +58,7 @@ For all objects:
 * What CSS class options are there?
   * Is there a default for each option?
 
-#### Content model
+### Content model
 
 To answer the first question, the 'content model' should be specified, either in English or, preferably using some specialized notation system.
 
@@ -67,7 +67,7 @@ What are the aspects of a content model?
 * Is there a required order for child elements and their descendants or can the order be random?
 * The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the custom element may contain one or more 'named slots').
 
-#### Proposed syntax for describing content models (subset of DTD content models)
+### Proposed syntax for describing content models (subset of DTD content models)
 ```
 (x)             only one x element
 (x)*            0 or more x elements
@@ -82,13 +82,13 @@ What are the aspects of a content model?
 (x+, y?, z*)    1 or more x followed by 0 or 1 y, followed by 0 or more z elements
 ```
 
-#### Describing HTML elements
+### Describing HTML elements
 
 * Link to the MDN website
 
-### Examples
+## Examples
 
-#### `class="il-accordion"`
+### `class="il-accordion"`
 
 Add behavior to a contain element such that its `details` children can be toggled `open` or closed in specific ways.
 
@@ -115,7 +115,7 @@ Auxiliary classes that change the styling of `il-accordion`:
 * `il-details-solid` (default): No border around the summary (and details/summary when open)
 * `il-details-bordered`: Adds border around the summary (and details/summary when open)
 
-#### `<il-breadcrumbs>`
+### `<il-breadcrumbs>`
 
 Provides a breadcrumbs trail (list of links) that shows the position of the current page within the site and lets the visitor navigate up the page hierarchy.
 
