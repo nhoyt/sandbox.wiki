@@ -6,7 +6,7 @@ The main benefits of a conceptual model derive from creating meaningful labels a
 
 ## toolkit objects
 
-There are three main toolkit objects
+There are three main toolkit objects:
 1. custom element
 1. CSS class for container element
 1. CSS class for standalone element
