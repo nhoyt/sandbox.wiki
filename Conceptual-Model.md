@@ -1,13 +1,14 @@
 ## Overview
 
-The purpose of a conceptual model is to describe all of the objects and actions within a system, as well as all pertinent relationships among them that users need to know about.
+The goal of a conceptual model is to provide precise descriptions of all of the objects, actions and relationships within a software system.
 
 The main benefits of a conceptual model derive from creating meaningful labels and terminology that are easily understood by the target audience and used consistently throughout the system.
 
 ## toolkit objects
 
-There are three main toolkit objects, which fall into two categories: `custom elements` and
-`CSS classes`.
+There are three main toolkit objects, which fall into two categories:
+* custom elements
+* CSS classes
 
 ### 1. `custom element`
 * Content: what elements may (or must) it contain?
