@@ -12,8 +12,8 @@ There are three main toolkit objects, which fall into two categories:
 
 ### 1. `custom element`
 * Content: what elements may (or must) it contain?
-* Classes: are their custom classes only for this element?
-* Attributes: are their custom attributes only for this element?
+* Classes: are there custom classes for this element?
+* Attributes: are there custom attributes for this element?
 
 ### 2. `CSS class` for container element
 * Content: what elements may (or must) it contain?
@@ -27,9 +27,9 @@ There are three main toolkit objects, which fall into two categories:
 * If so, what do they do?
 
 ### toolkit object properties
-* `attribute`: name and options for possible values
-* `slot`: slot name in a custom element and the elements in its content model that can specify and use that slot
-* `auxiliary class`: CSS class name and what its effects are (e.g. behavior, styling)
+* `attribute`: attribute name and its possible values; is it required or is there a default value?
+* `slot`: slot name in the content model of a custom element; which elements can specify and use that slot?
+* `auxiliary class`: CSS class name; what are its effects (e.g. behavior, styling)?
 
 ### Notes
 
