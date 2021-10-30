@@ -11,20 +11,20 @@ There are three main toolkit objects, which fall into two categories:
 * CSS classes
 
 ### 1. `custom element`
-* Content: what elements may (or must) it contain?
-* Classes: are there custom classes for this element?
-* Attributes: are there custom attributes for this element?
+* Content: what child elements may (or must) it contain?
+* Classes: are there custom classes for this element? If so, what do they do?
+* Attributes: are there custom attributes for this element? If so, what do they do?
 
 ### 2. `CSS class` for container element
 * Content: what elements may (or must) it contain?
-* This class is referred to as the main class.
-* Are there other auxiliary classes associated with the main class?
-* If so, what do they do?
+* Referring to this class as the main class:
+  * Are there other auxiliary classes associated with the main class?
+  * If so, what do they do?
 
 ### 3. `CSS class` for standalone element
-* This class is referred to as the main class.
-* Are there other auxiliary classes associated with the main class?
-* If so, what do they do?
+* Referring to this class as the main class:
+  * Are there other auxiliary classes associated with the main class?
+  * If so, what do they do?
 
 ### toolkit object properties
 * `attribute`: attribute name and its possible values; is it required or is there a default value?
