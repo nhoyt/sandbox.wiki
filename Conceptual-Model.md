@@ -67,9 +67,13 @@ constrained, it should be specified precisely, either in English or using some s
 Some containers in the system may allow arbitrary HTML as content, in which case a content model is unnecessary. However, in such cases where the content model is wide open, it may be useful or even necessary to provide guidelines that indicate how the content will rendered.
 
 What are the aspects of a content model?
+* Which child elements can the parent element contain?
+* Is there a required order for the child elements or can the order be random?
 
-* Is there a required order for child elements and their descendants or can the order be random?
+Notes:
 * The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the custom element may contain one or more 'named slots').
+* The elements in the content model should link to descriptions of how they are used, as necessary.
+* For built-in HTML elements, link to the description on the MDN website.
 
 ### Proposed syntax for describing content models (subset of DTD content models)
 ```
@@ -85,10 +89,6 @@ What are the aspects of a content model?
 (x | y)+        any sequence of x and y elements
 (x+, y?, z*)    1 or more x followed by 0 or 1 y, followed by 0 or more z elements
 ```
-
-### Describing HTML elements
-
-* Link to the MDN website
 
 ## Examples
 
