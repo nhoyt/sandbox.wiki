@@ -75,7 +75,7 @@ Notes:
 * The elements in the content model should link to descriptions of how they are used, as necessary.
 * For built-in HTML elements, link to the description on the MDN website.
 
-### Proposed syntax for describing content models (subset of DTD content models)
+### Proposed notation system for content models
 ```
 (x)             only one x element
 (x)*            0 or more x elements
