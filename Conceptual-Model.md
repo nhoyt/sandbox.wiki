@@ -94,7 +94,7 @@ What are the aspects of a content model?
 
 ### `class="il-accordion"`
 
-Add behavior to a contain element such that its `details` children can be toggled `open` or closed in specific ways.
+Add behavior to a container element (typically a 'div') such that its `details` children can be toggled `open` or 'closed' in specific ways.
 
 * Object type: `class for container element`
 * Suggested container element: `div`
