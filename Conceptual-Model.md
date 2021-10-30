@@ -37,7 +37,7 @@ As seen above, there are three main properties for toolkit objects:
 1. classes
 1. attributes
 
-Each of these is described in different ways, and some only apply to certain toolkit objects
+Each of these is described in different ways, and some only apply to certain toolkit objects.
 
 ### content
 * Applies to `custom element` and `CSS class for container element`
@@ -53,44 +53,16 @@ Each of these is described in different ways, and some only apply to certain too
 * Applies only to 'custom element'
 * For each custom attribute that can be specified on a custom element, we need to specify:
   * Is it required or not?
-  * If it is not required, does it have a default value?
+  * If it is not required, does it have a default value? Or does it even require a value?
   * Is there a set of values to choose from, and if so, what is the effect of each one?
   * Or can the value be any text string, e.g., some sort of label?
-  
 
+## Content model
 
+When the content model for a `custom element` or a `CSS class for container element` is straightforward and rigidly 
+constrained, it should be specified precisely, either in English or, preferably using some specialized notation system.
 
-
-* `attribute`: attribute name and its possible values; is it required or is there a default value?
-* `slot`: slot name in the content model of a custom element; which elements can specify and use that slot?
-* `auxiliary class`: CSS class name; what are its effects (e.g. behavior, styling)?
-
-## Notes
-
-### Main questions to be answered in documentation for toolkit objects
-
-For custom elements and container classes, the main question that should be answered is:
-
-* What can I put inside of this element or container? (Content model)
-
-For custom elements:
-
-* Within the element's contents, are there `named slots`, and if so, what is the purpose of each?
-
-For all objects:
-
-* What attribute options are there? For each attribute:
-  * Is it required or not?
-  * Is there a set of values to choose from, and if so, what does each one mean or do?
-  * Does the attribute have a default value?
-  * Or can the value be any text string, e.g., some sort of label?
-
-* What CSS class options are there?
-  * Is there a default for each option?
-
-### Content model
-
-To answer the first question, the 'content model' should be specified, either in English or, preferably using some specialized notation system.
+Some containers in the system, on the other hand, may contain arbitrary HTML as content, in which case it is pointless to specify a content model. However, in most cases where the content model is wide open, it may be useful or even necessary to provide guidelines that indicate how that content will rendered.
 
 What are the aspects of a content model?
 
